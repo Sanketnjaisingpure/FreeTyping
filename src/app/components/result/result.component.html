@@ -1,0 +1,19 @@
+@if (result(); as r) {
+  <section class="result">
+    <h2>{{ r.wpm }} <span>WPM</span></h2>
+    <p class="mode">{{ r.mode === 'time' ? r.modeValue + ' seconds' : r.modeValue + ' words' }}</p>
+
+    <div class="stats">
+      <div><strong>{{ r.accuracy }}%</strong><span>Accuracy</span></div>
+      <div><strong>{{ r.correctKeystrokes }}</strong><span>Correct</span></div>
+      <div><strong>{{ r.incorrectKeystrokes }}</strong><span>Incorrect</span></div>
+    </div>
+
+    <canvas baseChart [data]="chartData()" [options]="chartOptions" [type]="'line'"></canvas>
+
+    <div class="actions">
+      <button (click)="retest()">🔁 Retest</button>
+      <button (click)="next()">➡️ Next</button>
+    </div>
+  </section>
+}

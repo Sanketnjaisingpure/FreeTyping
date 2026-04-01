@@ -1,0 +1,60 @@
+.result {
+  max-width: 900px;
+  margin: 3rem auto;
+  color: #d6d8e6;
+
+  h2 {
+    font-size: 4rem;
+    margin: 0;
+    color: #e2b714;
+
+    span {
+      font-size: 1.2rem;
+      color: #a9adc1;
+    }
+  }
+}
+
+.mode {
+  color: #8b90aa;
+  margin-bottom: 1.5rem;
+}
+
+.stats {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+
+  div {
+    background: #23253c;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    min-width: 130px;
+  }
+
+  strong {
+    display: block;
+    color: #e2b714;
+    font-size: 1.3rem;
+  }
+
+  span {
+    color: #9ba1bd;
+  }
+}
+
+.actions {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+
+  button {
+    border: none;
+    border-radius: 0.6rem;
+    padding: 0.65rem 1rem;
+    background: #e2b714;
+    color: #1a1a2e;
+    font-weight: 700;
+    cursor: pointer;
+  }
+}
