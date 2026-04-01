@@ -1,0 +1,22 @@
+<section class="test-wrap">
+  <div class="timer">{{ timerLabel() }}</div>
+
+  <div class="typing-area">
+    @for (word of words(); track $index; let wordIndex = $index) {
+      <span class="word" [class.active-word]="wordIndex === currentWordIndex()">
+        @for (char of word.split(''); track $index; let charIndex = $index) {
+          <span [class]="getCharClass(wordIndex, charIndex, char)">{{ char }}</span>
+        }
+      </span>
+    }
+  </div>
+
+  <input
+    class="hidden-input"
+    autofocus
+    [ngModel]="input()"
+    (ngModelChange)="onInput($event)"
+    spellcheck="false"
+    autocomplete="off"
+  />
+</section>

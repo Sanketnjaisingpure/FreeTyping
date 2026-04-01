@@ -1,0 +1,51 @@
+.home {
+  max-width: 720px;
+  margin: 5rem auto;
+  text-align: center;
+
+  h1 {
+    font-size: 3rem;
+    color: #e2b714;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: #a9adc1;
+    margin-bottom: 2rem;
+  }
+}
+
+.pill-row {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+
+  button {
+    background: #23253c;
+    color: #c6cadb;
+    border: 1px solid #353957;
+    border-radius: 999px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+
+    &.active {
+      color: #1a1a2e;
+      background: #e2b714;
+      border-color: #e2b714;
+      font-weight: 600;
+    }
+  }
+}
+
+.start {
+  margin-top: 1rem;
+  padding: 0.7rem 1.3rem;
+  border-radius: 0.75rem;
+  border: none;
+  background: #e2b714;
+  color: #1a1a2e;
+  font-weight: 700;
+  cursor: pointer;
+}

@@ -1,0 +1,19 @@
+<section class="home">
+  <h1>FreeTyping.com</h1>
+  <p>Fast, focused, and distraction-free typing tests.</p>
+
+  <div class="pill-row">
+    <button [class.active]="selectedMode() === 'time'" (click)="setMode('time')">Time Mode</button>
+    <button [class.active]="selectedMode() === 'words'" (click)="setMode('words')">Word Mode</button>
+  </div>
+
+  <div class="pill-row">
+    @for (option of selectedMode() === 'time' ? timeModes : wordModes; track option) {
+      <button [class.active]="selectedValue() === option" (click)="setValue(option)">
+        {{ option }} {{ selectedMode() === 'time' ? 'sec' : 'words' }}
+      </button>
+    }
+  </div>
+
+  <button class="start" (click)="start()">Start Test</button>
+</section>
